@@ -1,0 +1,35 @@
+{
+  "1932542093": {
+    "refCount": 0,
+    "refBy": null
+  },
+  "6816320197": {
+    "refCount": 0,
+    "refBy": null
+  },
+  "8174479177": {
+    "refCount": 0,
+    "refBy": null,
+    "joinedAt": 1782244435505
+  },
+  "users": {
+    "6816320197": {
+      "id": 6816320197,
+      "firstName": "...since",
+      "username": null,
+      "refCount": 0,
+      "refBy": null,
+      "joinedAt": "2026-06-23T20:02:26.154Z",
+      "vipGiven": false
+    },
+    "8174479177": {
+      "id": 8174479177,
+      "firstName": "E",
+      "username": null,
+      "refCount": 0,
+      "refBy": null,
+      "joinedAt": "2026-06-23T20:05:45.917Z",
+      "vipGiven": false
+    }
+  }
+}
